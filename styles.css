@@ -371,7 +371,7 @@ section{position:relative}
 [dir="rtl"] .statement-line{line-height:1.16}
 [dir="rtl"] .kicker,[dir="rtl"] .stat span,[dir="rtl"] .metric span,[dir="rtl"] .project-idx,
 [dir="rtl"] .step-n,[dir="rtl"] .card-n,[dir="rtl"] .foot-note,[dir="rtl"] .hero-meta{letter-spacing:0}
-.stat b,.metric b,.cert-row .d,.cert-bar b,.hero-meta span{direction:ltr;unicode-bidi:isolate}
+.stat b,.metric b,.cert-row .d,.cert-bar b,.hero-meta span,[dir="rtl"] .project-idx,[dir="rtl"] .step-n,[dir="rtl"] .card-n{direction:ltr;unicode-bidi:isolate}
 @media (max-width:900px){.process .step:last-child{grid-column:1/-1}}
 [dir="rtl"] .hero-title .l2{color:rgba(245,244,242,.34);-webkit-text-stroke:0}
 [dir="rtl"] .sec-title .out{color:rgba(245,244,242,.34);-webkit-text-stroke:0}
